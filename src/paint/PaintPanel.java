@@ -155,7 +155,7 @@ public class PaintPanel extends JPanel {
             s.draw(g);
         }
 
-        if (selectedAction == ActionTypes.DRAW && selectedShape == ShapeType.POLYGON && polygonPoints.size() > 1) {
+        if (polygonPoints.size() > 1) {
             g.setColor(Color.GRAY);
             for (int i = 0; i < polygonPoints.size() - 1; i++) {
                 Point p1 = polygonPoints.get(i);

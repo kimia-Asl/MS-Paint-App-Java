@@ -37,8 +37,8 @@ public class Point {
         this.y = y;
     }
     public void move(int dx, int dy) {
-    	this.x +=x;
-    	this.y+=y;
+    	this.x += dx;
+    	this.y += dy;
     }
 
     @Override

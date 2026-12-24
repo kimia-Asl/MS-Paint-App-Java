@@ -31,7 +31,7 @@ public class Rectangle extends Shape {
         int w = Math.abs(x2 - x1);
         int h = Math.abs(y2 - y1);
 
-        if (filled) {
+        if (isFilled()) {
             g.fillRect(x, y, w, h);
         } else {
             g.drawRect(x, y, w, h);

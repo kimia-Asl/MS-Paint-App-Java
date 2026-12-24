@@ -17,7 +17,7 @@ public class Polygon extends Shape {
         }
 
         this.nPoints = points.size();
-        updateBoundsAndArrays(); // محاسبه x1, y1, x2, y2 و xPoints, yPoints
+        updateBoundsAndArrays(); // Compute bounds and coordinate arrays
     }
 
     private void updateBoundsAndArrays() {
@@ -49,7 +49,7 @@ public class Polygon extends Shape {
     @Override
     public void draw(Graphics g) {
         g.setColor(color);
-        if (filled) {
+        if (isFilled()) {
             g.fillPolygon(xPoints, yPoints, nPoints);
         } else {
             g.drawPolygon(xPoints, yPoints, nPoints);

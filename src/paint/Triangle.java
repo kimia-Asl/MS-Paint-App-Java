@@ -16,7 +16,7 @@ public class Triangle extends Shape {
         int[] xPoints = {p1.getX(), p2.getX(), p3.getX()};
         int[] yPoints = {p1.getY(), p2.getY(), p3.getY()};
         g.setColor(color);
-        if (filled) {
+        if (isFilled()) {
             g.fillPolygon(xPoints, yPoints, 3);
         } else {
             g.drawPolygon(xPoints, yPoints, 3);

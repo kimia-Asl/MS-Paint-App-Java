@@ -1,19 +1,71 @@
-# Java Paint Application
+# MS Paint App – Java
 
-A simple object-oriented desktop Paint application built with Java (Swing/AWT).
+A desktop-based drawing application developed in Java using Swing and AWT.
+
+## Overview
+
+This project implements a simple graphical painting application that allows users to create, manipulate, and customize geometric shapes through an interactive graphical interface.
 
 ## Features
-- **Shapes:** Line, Rectangle, Square, Oval, Circle, Triangle, and Polygon.
-- **OOP Architecture:** Base `Shape` class with `Point`, `ShapeType`, and `ActionTypes`.
-- **Interactive Canvas:** Custom drawing powered by `PaintPanel` and `MyPaintingArea`.
 
-## How to Run
+- Draw geometric shapes:
+  - Circle
+  - Square
+  - Rectangle
+  - Oval
+  - Line
+  - Triangle
+  - Polygon
+- Move existing shapes.
+- Resize selected shapes.
+- Delete shapes.
+- Fill shapes with color.
+- Interactive mouse-based drawing and editing.
 
-1. Compile:
-   ```bash
-   javac -d out src/*.java
-   ```
-2. Run:
-   ```bash
-   java -cp out Main
-   ```
+## Technologies
+
+- Java
+- Java Swing
+- Java AWT
+- Object-Oriented Programming
+
+## OOP Concepts
+
+The project demonstrates:
+- Abstraction through an abstract Shape class.
+- Inheritance through specialized shape classes.
+- Polymorphism through method overriding.
+- Encapsulation of shape properties and behavior.
+- Event-driven programming through mouse listeners.
+
+## Project Structure
+
+```text
+MS-Paint-App-Java/
+├── src/
+│   └── paint/
+│       ├── Main.java
+│       ├── PaintPanel.java
+│       ├── Shape.java
+│       ├── Circle.java
+│       ├── Rectangle.java
+│       ├── Square.java
+│       ├── Oval.java
+│       ├── Line.java
+│       ├── Triangle.java
+│       ├── Polygon.java
+│       ├── Point.java
+│       ├── ShapeType.java
+│       └── ActionTypes.java
+└── README.md
+```
+
+## Running the Application
+
+Make sure Java JDK is installed.
+
+Compile and run from the project root:
+
+```bash
+javac -d out src/paint/*.java
+java -cp out paint.Main

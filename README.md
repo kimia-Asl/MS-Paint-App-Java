@@ -1,3 +1,4 @@
+<img width="1152" height="864" alt="Ms Paint Java" src="https://github.com/user-attachments/assets/2db4f034-0d31-4325-bbee-e2f5b72310e5" />
 # MS Paint App – Java
 
 A desktop-based drawing application developed in Java using Swing and AWT.
